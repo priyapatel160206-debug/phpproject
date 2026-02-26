@@ -1,0 +1,315 @@
+.header
+{
+	position: sticky;
+	top:0; left: 0; right: 0;
+	background-color:white;
+	z-index: 1000;
+	box-shadow: 0 0.5rem 1rem rgba(233, 143, 163, 0.795);
+}
+.header .flex
+{
+	margin: 0 auto;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	height:80px;
+	position: relative;
+}
+.header .flex .logo
+{
+	font-size: 2.5rem;
+	color: rgb(250, 158, 173);
+	font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.header .flex .navbar ul
+{
+	list-style: none;
+	font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.header .flex .navbar ul li
+{
+	float: left;
+	position: relative;
+}
+.header .flex .navbar ul li a
+{
+	font-size: 20px;
+	padding: 0.5rem 1rem;
+	display: block;
+	color:rgb(243, 91, 116);
+	text-decoration: none;
+
+}
+.header .flex .navbar ul li a:hover
+{
+	background-color: pink;
+	color: white;
+}
+.header .flex .navbar ul li ul
+{
+	position: absolute;
+	left: 0;
+	width: 10rem;
+	background-color: white;
+	animation: fadeIn .2s linear;
+	display: none;
+}
+
+.header .flex .navbar ul li ul li
+{
+	width:100%;
+}
+.header .flex .navbar ul li:hover ul
+{
+	display: inline-block;
+}
+.header .flex .icon>*
+{
+	font-size:20px;
+	margin-left: 1rem;
+	color:black;
+	cursor: pointer;
+}
+.header .flex .icon>*:hover
+{
+	color: pink;
+}
+.header .flex .icons span{
+	font-size: 20px;
+}
+.section
+{
+	background: url(../images/home_image.jpg) no-repeat;
+	background-size: cover;
+	background-position: center;
+	display: flex;
+	align-items: left;
+	justify-content: left;
+	height: 530px;
+
+}
+.section .content 
+{
+
+	font-size: 40px;
+	text-align: left;
+	justify-content:left;
+	margin-bottom: 150px;
+	color: rgb(228, 89, 112);
+}
+.section .content p
+{
+	color:rgb(216, 12, 46);
+}
+
+.footer
+{
+	background-color: rgb(248, 224, 239);
+	box-shadow: 0 0.5rem 1rem rgba(233, 143, 163, 0.795);
+}
+.footer .box-container
+{
+	max-width: 4000px;
+	margin: 0 auto;
+	display: grid;
+	grid-template-columns: repeat(auto-fit,minmax(5rem,1fr));
+	gap: 0rem;
+	align-items: flex-start;
+}
+.footer .box-container .box h2
+{
+	font-size: 1.5rem;
+	color: black;
+	margin-bottom: 1rem;
+}
+.footer .box-container a,
+.footer .box-container p
+{
+	font-size: 1.5rem;
+	color:rgb(243, 91, 116);
+	padding: 1px 0;
+	display: block;
+	text-decoration: none;
+}
+.footer .box-container a i,
+.footer .box-container p i
+{
+	color:rgb(243, 91, 116);
+	padding-right: 0.5rem;
+}
+.footer .box-container a:hover
+{
+	text-decoration: underline;
+	color:rgb(248, 14, 53);
+}
+.footer .copyright
+{
+	text-align: center;
+	padding-top: 1rem;
+	margin-top: 1rem;
+	border-top:black 2px solid;
+	font-size: 1.2rem;
+}
+.footer .copyright span
+{
+	color: rgb(236, 78, 104);
+}
+.heading
+{
+	text-align: center;
+	font-size: 3rem;
+	color: black;
+	padding: 1rem;
+	margin: 1rem 0;
+	background:rgba(253, 203, 214, 0.795);
+}
+.heading span{
+	color: rgb(241, 69, 97);
+}
+.aboutus .row
+{
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+	flex-wrap: wrap;
+	padding: 0.5rem 0;
+	padding-bottom: 3rem;
+}
+.aboutus .row .about_img
+{
+	flex: 30rem;
+	position: relative;
+}
+.aboutus .row .about_img img
+{
+	height: 400px;
+	width: 400px;
+	border: 1px solid black;
+	border-radius: 5px;
+	box-shadow: 0.5rem 1rem rgba(0,0,0,0.2);
+}
+.aboutus .row .content
+{
+	flex: 2 2 50rem;
+}
+.aboutus .row .content h2
+{
+	font-size: 3rem;
+	color: black;
+}
+.aboutus .row .content p
+{
+	font-size: 1.5rem;
+	color: rgb(38, 4, 78);
+	padding: 0.5rem;
+	padding-top: 1rem;
+	line-height: 1.2;
+	font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.context .row1
+{
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+	flex-wrap: wrap;
+	padding: 0.5rem 0;
+	padding-bottom: 3rem;
+}
+.context .row1 .context_img
+{
+	flex: 30rem;
+	position: relative;
+}
+.context .row1 .context_img img
+{
+	height: 400px;
+	width: 400px;
+	border: 1px solid black;
+	border-radius: 5px;
+	box-shadow: 0.5rem 1rem rgba(0,0,0,0.2);
+}
+.context .row1 .content
+{
+	flex:2 2 50rem;
+}
+
+.context .row1 .content h2
+{
+	font-size: 3rem;
+	color: black;
+}
+.context .row1 .content p
+{
+	font-size: 1.5rem;
+	color: rgb(38, 4, 78);
+	padding: 0.5rem;
+	padding-top: 1rem;
+	line-height: 1.2;
+	font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+@media (max-width: 768px) {
+  .navbar ul {
+    flex-direction: column;
+  }
+  .header .flex .navbar ul li a
+  {
+	font-size: 15px;
+	padding: 0rem 0.5rem;
+	display:list-item;
+  }
+  .header .flex
+  {
+	height: 100px;
+  }
+  .section{
+	height: 200px;
+  }
+  .section .content
+  {
+	font-size: 20px;
+  }
+  .header .flex .logo
+  {
+	font-size: 1rem;
+  }
+  .header .flex .icon>*
+  {
+	font-size:15px ;
+  }
+  .footer .box-container
+  {
+	max-width: min-content;
+	display: inline;
+  }
+  .header .flex .icons span
+  {
+	font-size: 15px;
+  }
+  .footer .box-container .box h2
+  {
+	font-size: 1rem;
+  }
+  .footer .box-container a,
+  .footer .box-container p	 
+  {
+	font-size: 1rem;
+  }
+  .heading
+  {
+	font-size: 2rem;
+  }
+  .aboutus .row .about_img img
+  {
+	height: 250px;
+	width: 250px;
+  }
+  .aboutus .row .content h2
+  {
+	font-size: 2rem;
+  }
+  .aboutus .row .content p
+  {
+	font-size: 1.1rem;
+  }
+  
+}
